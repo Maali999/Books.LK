@@ -1,0 +1,86 @@
+<html>
+<head> <title>Books</title> 
+
+<style>
+
+ body{
+    background-image: url(bg.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+ }
+
+ .title{
+    font-size: 120;
+    color: white;
+    margin-bottom: 100px;
+ }
+
+ .txt{
+    width: 400px;
+    padding: 25;
+    margin-block-start: 10px;
+    border-radius: 15px;
+    border-style: initial;
+ }
+
+ .inputContainer{
+    margin-top: -50px;
+ }
+
+ .container{
+   
+    padding: 35;
+    padding-bottom: 100px;
+ }
+
+ .submit{
+    margin-top: 20px;
+    width: 150px;
+    padding: 15px;
+    background: white;
+    border-style: initial;
+    border-radius: 10px;
+ }
+
+</style>
+
+<script>
+
+function navigate() {
+   let user = document.getElementById('user').value;
+   let pswd = document.getElementById('pswd').value;
+
+   if(user == "" || pswd == "") {
+      alert('All fields are Required');
+   }
+   else {
+      window.location.href = 'http://localhost/MP04/Library.php';
+   }
+
+   
+}
+
+</script>
+
+</head>
+
+<body>
+  
+  <center>
+   <div class="container"> 
+    <h1 class="title">Books.LK</h1>
+
+    <div class="inputContainer">
+        <input class="txt" type="text" placeholder="User ID" id="user"> <br>    
+        <input class="txt" type="password" placeholder="Password" id="pswd"> <br>
+        <input class="submit" type="submit" value="Login" onclick="navigate()">
+    </div>
+   </div> 
+  </center>
+</body>
+
+</html>
